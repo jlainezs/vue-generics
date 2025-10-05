@@ -1,14 +1,17 @@
 # Using generics in Vue components
-This POC shows how to use generics in Vue3 components.
+This sample project shows how to use generics in Vue3 components.
 
-## Recommended Browser Setup
+## src/components/List.vue
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd) 
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+Implements a table. Its items are bound to the the component using the property items,
+which is declared as a generic array.
+
+## Items typ definition
+
+Recipe.ts and WebSite.ts are deining the types for the items array in RecipePage.vue and WebSitePage.vue.
+The idea is to minimize the code duplication moving common code to the List.vue component.
+
+To configure some aspects of the component, we are using the config prop.
 
 ## Type Support for `.vue` Imports in TS
 
